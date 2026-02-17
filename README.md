@@ -167,15 +167,22 @@ Proyecto de práctica para reforzar conocimientos y aplicar mejores prácticas e
 
 ---
 
-### [Práctica Spring Boot - API REST](https://github.com/Danie0822/practica-spring-boot)
-**Tecnologías:** Spring Boot • Java • JPA • REST API
+### [BookShop - Sistema de Librería](https://github.com/Danie0822/bookshop-daniel-morales)
+**Stack Tecnológico:**
+- **Frontend:** React v19 • Vite • Tailwind CSS • Zustand • TanStack Query • React Router • Axios  
+- **Backend:** Spring Boot 3.x • Spring Security + JWT • Spring Data JPA • BCrypt • Flyway • Swagger/OpenAPI  
+- **Infraestructura:** Docker & Docker Compose • PostgreSQL  
 
-**Objetivo:**  
-Repositorio para reforzar conocimientos en **Spring Boot**. Implementa una API REST para la gestión de usuarios con operaciones CRUD completas.
+**Descripción:**  
+Sistema completo de librería con API REST en Spring Boot y frontend en React. Incluye autenticación con JWT, migraciones automáticas con Flyway y documentación interactiva con Swagger.
 
 **Características principales:**
-- API REST completa con Spring Boot  
-- Operaciones CRUD para la gestión de usuarios  
+- Backend robusto con Spring Boot 3.x y Spring Security + JWT  
+- Frontend moderno con React v19, Zustand para estado global y TanStack Query para peticiones HTTP  
+- Migraciones automáticas de base de datos con Flyway  
+- Documentación interactiva de la API con Swagger/OpenAPI  
+- Contenedorización completa con Docker y Docker Compose  
+- Encriptación de contraseñas con BCrypt  
 
 ---
 
