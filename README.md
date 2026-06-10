@@ -167,25 +167,6 @@ Proyecto de práctica para reforzar conocimientos y aplicar mejores prácticas e
 
 ---
 
-### [BookShop - Sistema de Librería](https://github.com/Danie0822/bookshop-daniel-morales)
-**Stack Tecnológico:**
-- **Frontend:** React v19 • Vite • Tailwind CSS • Zustand • TanStack Query • React Router • Axios  
-- **Backend:** Spring Boot 3.x • Spring Security + JWT • Spring Data JPA • BCrypt • Flyway • Swagger/OpenAPI  
-- **Infraestructura:** Docker & Docker Compose • PostgreSQL  
-
-**Descripción:**  
-Sistema completo de librería con API REST en Spring Boot y frontend en React. Incluye autenticación con JWT, migraciones automáticas con Flyway y documentación interactiva con Swagger.
-
-**Características principales:**
-- Backend robusto con Spring Boot 3.x y Spring Security + JWT  
-- Frontend moderno con React v19, Zustand para estado global y TanStack Query para peticiones HTTP  
-- Migraciones automáticas de base de datos con Flyway  
-- Documentación interactiva de la API con Swagger/OpenAPI  
-- Contenedorización completa con Docker y Docker Compose  
-- Encriptación de contraseñas con BCrypt  
-
----
-
 ### [EssenZial - E-commerce de Perfumes](https://github.com/Danie0822/EssenZial)
 **Repositorios:**
 - Web: [EssenZial - GitHub](https://github.com/Danie0822/EssenZial)  
