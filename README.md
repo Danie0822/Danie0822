@@ -138,53 +138,6 @@ Monorepo que contiene una API backend y una aplicación frontend para gestionar 
 
 ---
 
-### [Landing Page](https://github.com/Danie0822/landing-page)
-**Tecnologías:** React • Vite • Tailwind CSS
-
-**Descripción:**  
-Landing page moderna y responsiva que presenta servicios, misión, visión y contacto. Estructurada modularmente y con componentes reutilizables.
-
-**Características principales:**
-- Estructura en React con Vite  
-- Estilos con Tailwind CSS  
-- Componentes reutilizables y diseño responsive  
-- Secciones: Hero, Servicios, Misión/Visión, Países, Sobre Nosotros, Contacto y Footer  
-
----
-
-### [API Veterinaria - Práctica Backend](https://github.com/Danie0822/veterinaria_api.git)
-**Tecnologías:** Node.js • Express.js • Sequelize • PostgreSQL • Docker • Swagger • JWT
-
-**Objetivo:**  
-Proyecto de práctica para reforzar conocimientos y aplicar mejores prácticas en el desarrollo de APIs RESTful.
-
-**Características principales:**
-- Arquitectura limpia y escalable para APIs RESTful  
-- Contenedorización completa con Docker y Docker Compose  
-- ORM con Sequelize para PostgreSQL  
-- Documentación técnica completa con Swagger  
-- Sistema de autenticación basado en JWT  
-
----
-
-### [EssenZial - E-commerce de Perfumes](https://github.com/Danie0822/EssenZial)
-**Repositorios:**
-- Web: [EssenZial - GitHub](https://github.com/Danie0822/EssenZial)  
-- Mobile: [React Native App](https://github.com/Danie0822/tienda_react)
-
-**Stack Tecnológico:**
-- **Frontend Web:** JavaScript, Bootstrap  
-- **Backend:** Node.js, MySQL  
-- **Mobile:** React Native, Expo Go  
-
-**Características:**
-- Sistema completo de e-commerce  
-- Gestión de inventarios, clientes y órdenes  
-- API RESTful robusta  
-- Aplicación móvil multiplataforma  
-
----
-
 ### [Bookshop Management System](https://github.com/Danie0822/bookshop-daniel-sandoval)
 **Practica:** Repositorio para reforzar conocimientos en **React (frontend)** y **Spring Boot (backend)**.
 
@@ -207,6 +160,39 @@ Monorepo que contiene una API backend y una aplicacion frontend para la gestion 
 - Respuestas API estandarizadas y manejo global de excepciones
 
 ---
+
+### [Landing Page](https://github.com/Danie0822/landing-page)
+**Tecnologías:** React • Vite • Tailwind CSS
+
+**Descripción:**  
+Landing page moderna y responsiva que presenta servicios, misión, visión y contacto. Estructurada modularmente y con componentes reutilizables.
+
+**Características principales:**
+- Estructura en React con Vite  
+- Estilos con Tailwind CSS  
+- Componentes reutilizables y diseño responsive  
+- Secciones: Hero, Servicios, Misión/Visión, Países, Sobre Nosotros, Contacto y Footer  
+
+---
+
+### [EssenZial - E-commerce de Perfumes](https://github.com/Danie0822/EssenZial)
+**Repositorios:**
+- Web: [EssenZial - GitHub](https://github.com/Danie0822/EssenZial)  
+- Mobile: [React Native App](https://github.com/Danie0822/tienda_react)
+
+**Stack Tecnológico:**
+- **Frontend Web:** JavaScript, Bootstrap  
+- **Backend:** Node.js, MySQL  
+- **Mobile:** React Native, Expo Go  
+
+**Características:**
+- Sistema completo de e-commerce  
+- Gestión de inventarios, clientes y órdenes  
+- API RESTful robusta  
+- Aplicación móvil multiplataforma  
+
+---
+
 
 ## Experiencia Laboral
 
