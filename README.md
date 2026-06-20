@@ -153,11 +153,9 @@ Monorepo que contiene una API backend y una aplicacion frontend para la gestion 
 - Monorepo con frontend y backend separados
 - Autenticacion JWT con control de acceso basado en roles (Admin / Client)
 - Gestion de usuarios con CRUD completo y eliminacion logica (soft delete)
-- Encriptacion de contrasenas con BCrypt
 - Migraciones automaticas con Flyway
 - Almacenamiento de imagenes con AWS S3
 - Documentacion de la API con Swagger / OpenAPI
-- Respuestas API estandarizadas y manejo global de excepciones
 
 ---
 
