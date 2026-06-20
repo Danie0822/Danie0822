@@ -185,24 +185,51 @@ Proyecto de práctica para reforzar conocimientos y aplicar mejores prácticas e
 
 ---
 
+### [Bookshop Management System](https://github.com/Danie0822/bookshop-daniel-sandoval)
+**Practica:** Repositorio para reforzar conocimientos en **React (frontend)** y **Spring Boot (backend)**.
+
+Monorepo que contiene una API backend y una aplicacion frontend para la gestion de una libreria con autenticacion JWT y control de acceso por roles.
+
+**Resumen:**
+- **Proposito:** Gestionar libros, usuarios y acceso basado en roles (Admin / Client).
+- **Frontend:** React v19 + Vite + Tailwind CSS + Zustand + TanStack Query + Axios
+- **Backend:** Spring Boot 3.x + Spring Security + JWT + Spring Data JPA + PostgreSQL + Flyway + Swagger
+- **Despliegue:** Contenedorizado con Docker y Docker Compose
+
+**Caracteristicas principales:**
+- Monorepo con frontend y backend separados
+- Autenticacion JWT con control de acceso basado en roles (Admin / Client)
+- Gestion de usuarios con CRUD completo y eliminacion logica (soft delete)
+- Encriptacion de contrasenas con BCrypt
+- Migraciones automaticas con Flyway
+- Almacenamiento de imagenes con AWS S3
+- Documentacion de la API con Swagger / OpenAPI
+- Respuestas API estandarizadas y manejo global de excepciones
+
+---
+
 ## Experiencia Laboral
 
 **Instituto Técnico Ricaldone**  
 Desarrollador Full Stack | Noviembre 2024 – Actual
 
-- Desarrollo backend con Javascript (Node.js, Express.js) y PHP (Laravel); frontend en Flutter y Vue.js.
-- Diseño, gestión y mantenimiento de bases de datos (MySQL, PostgreSQL, SQL Server).
-- Implementación de procesos ETL para migración, integración y transformación de datos.
-- Automatización de flujos de trabajo con Python.
-- Configuración de servidores y despliegue de aplicaciones en ambientes de producción (on-premise y AWS EC2).
+- Desarrollo backend con Node.js/Express, Laravel y Spring Boot (JPA).
+- Desarrollo frontend con React y Vue.js, y aplicaciones moviles con Flutter.
+- Gestion y optimizacion de bases de datos MySQL, PostgreSQL y SQL Server.
+- Implementacion de procesos ETL y automatizacion con Python.
+- Pruebas manuales y automatizadas con Playwright.
+- Documentacion tecnica de proyectos y APIs.
+- Gestion y orquestacion de contenedores con Docker.
+- Configuracion de servidores y despliegues on-premise y en AWS EC2.
 
 **Habit Inmobiliaria (Proyecto Freelance)**  
 Desarrollador Full Stack | Mayo 2024 – Diciembre 2024
 
-- Desarrollo backend con Node.js y Express; frontend con HTML, CSS y Bootstrap.
-- Creación de una aplicación móvil en Flutter.
-- Responsable del despliegue completo del sistema.
-- Gestión del proyecto y coordinación de un equipo de 5 integrantes.
+- Gestion del proyecto y coordinacion del equipo tecnico aplicando metodologias agiles para la organizacion y seguimiento de tareas.
+- Desarrollo backend con Node.js y Express.
+- Desarrollo frontend responsivo utilizando HTML, CSS y Bootstrap.
+- Creacion y optimizacion de aplicacion movil multiplataforma en Flutter.
+- Responsable del despliegue de los servicios.
 
 ---
 
