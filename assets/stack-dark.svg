@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 100" width="860" height="100" role="img" aria-label="Core stack: Java, Spring Boot, PostgreSQL, Docker, Node.js, Angular, React, Flutter, n8n">
+  <g>
+    <rect x="0.0" y="4" width="162.4" height="42" rx="10" fill="#161b22" stroke="#30363d"/>
+    <rect x="58.9" y="18" width="4" height="14" rx="2" fill="#f89820"/>
+    <text x="72.9" y="30.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf3">Java</text>
+  </g>
+  <g>
+    <rect x="174.4" y="4" width="162.4" height="42" rx="10" fill="#161b22" stroke="#30363d"/>
+    <rect x="209.7" y="18" width="4" height="14" rx="2" fill="#6db33f"/>
+    <text x="223.7" y="30.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf3">Spring Boot</text>
+  </g>
+  <g>
+    <rect x="348.8" y="4" width="162.4" height="42" rx="10" fill="#161b22" stroke="#30363d"/>
+    <rect x="383.3" y="18" width="4" height="14" rx="2" fill="#5b8db8"/>
+    <text x="397.3" y="30.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf3">PostgreSQL</text>
+  </g>
+  <g>
+    <rect x="523.2" y="4" width="162.4" height="42" rx="10" fill="#161b22" stroke="#30363d"/>
+    <rect x="574.2" y="18" width="4" height="14" rx="2" fill="#2496ed"/>
+    <text x="588.2" y="30.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf3">Docker</text>
+  </g>
+  <g>
+    <rect x="697.6" y="4" width="162.4" height="42" rx="10" fill="#161b22" stroke="#30363d"/>
+    <rect x="747.1" y="18" width="4" height="14" rx="2" fill="#6cc24a"/>
+    <text x="761.1" y="30.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf3">Node.js</text>
+  </g>
+  <g>
+    <rect x="87.2" y="56" width="162.4" height="42" rx="10" fill="#161b22" stroke="#30363d"/>
+    <rect x="135.7" y="70" width="4" height="14" rx="2" fill="#dd0031"/>
+    <text x="149.7" y="82.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf3">Angular</text>
+  </g>
+  <g>
+    <rect x="261.6" y="56" width="162.4" height="42" rx="10" fill="#161b22" stroke="#30363d"/>
+    <rect x="317.0" y="70" width="4" height="14" rx="2" fill="#61dafb"/>
+    <text x="331.0" y="82.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf3">React</text>
+  </g>
+  <g>
+    <rect x="436.0" y="56" width="162.4" height="42" rx="10" fill="#161b22" stroke="#30363d"/>
+    <rect x="489.1" y="70" width="4" height="14" rx="2" fill="#54c5f8"/>
+    <text x="503.1" y="82.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf3">Flutter</text>
+  </g>
+  <g>
+    <rect x="610.4" y="56" width="162.4" height="42" rx="10" fill="#161b22" stroke="#30363d"/>
+    <rect x="672.4" y="70" width="4" height="14" rx="2" fill="#ea4b71"/>
+    <text x="686.4" y="82.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf3">n8n</text>
+  </g>
+</svg>

@@ -7,22 +7,18 @@
 Backend developer building microservices with Java and Spring Boot. I also build AI agents and automations with Grok Bot and n8n, and I work daily with AI coding tools such as Claude Code, Cursor, OpenCode and Codex.
 
 <p>
-  <a href="https://www.linkedin.com/in/daniel-morales-694748263/"><img src="https://img.shields.io/badge/LinkedIn-0969da?style=flat-square&logoColor=white&logo=linkedin" alt="LinkedIn"></a>
-  <a href="mailto:alessandromorales0822@gmail.com"><img src="https://img.shields.io/badge/Email-1f2937?style=flat-square&logoColor=white&logo=gmail" alt="Email"></a>
-  <a href="./CERTIFICATES.md"><img src="https://img.shields.io/badge/Certificates-1f2937?style=flat-square&logoColor=white" alt="Certificates"></a>
+  <a href="https://www.linkedin.com/in/daniel-morales-694748263/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg"><img alt="LinkedIn" src="./assets/btn-linkedin-light.svg" height="32"></picture></a>
+  <a href="mailto:alessandromorales0822@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg"><img alt="Email" src="./assets/btn-email-light.svg" height="32"></picture></a>
+  <a href="./CERTIFICATES.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-certificates-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-certificates-light.svg"><img alt="Certificates" src="./assets/btn-certificates-light.svg" height="32"></picture></a>
 </p>
 
 <p>
   <sub><b>Core stack</b></sub><br>
-  <img src="https://img.shields.io/badge/Java-1f2937?style=flat-square&logoColor=white&logo=openjdk" alt="Java">
-  <img src="https://img.shields.io/badge/Spring_Boot-1f2937?style=flat-square&logoColor=white&logo=springboot" alt="Spring Boot">
-  <img src="https://img.shields.io/badge/PostgreSQL-1f2937?style=flat-square&logoColor=white&logo=postgresql" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/Docker-1f2937?style=flat-square&logoColor=white&logo=docker" alt="Docker">
-  <img src="https://img.shields.io/badge/Node.js-1f2937?style=flat-square&logoColor=white&logo=nodedotjs" alt="Node.js">
-  <img src="https://img.shields.io/badge/Angular-1f2937?style=flat-square&logoColor=white&logo=angular" alt="Angular">
-  <img src="https://img.shields.io/badge/React-1f2937?style=flat-square&logoColor=white&logo=react" alt="React">
-  <img src="https://img.shields.io/badge/Flutter-1f2937?style=flat-square&logoColor=white&logo=flutter" alt="Flutter">
-  <img src="https://img.shields.io/badge/n8n-1f2937?style=flat-square&logoColor=white&logo=n8n" alt="n8n">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
+    <img alt="Java, Spring Boot, PostgreSQL, Docker, Node.js, Angular, React, Flutter, n8n" src="./assets/stack-light.svg" width="100%">
+  </picture>
 </p>
 
 ## Experience by area
